@@ -1,0 +1,32 @@
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Development / OS generated files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Traces and Debug (if any local log files are generated)
+logs/
+*.log
+
+# Database files
+*.db
+*.sqlite3
+
+# The user's specific PDF files that shouldn't be tracked
+*.pdf
